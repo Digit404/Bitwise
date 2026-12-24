@@ -2,7 +2,7 @@ class Player {
     static players = [];
     static scoreHistory = [];
     static greaterIndicator = document.querySelector("#bigger");
-    
+
     constructor(playerUI) {
         this.playerUI = playerUI;
         this.score = 0;
@@ -22,12 +22,12 @@ class Player {
                 this.addScore(value);
             });
         }
-        
+
         this.undoButton.addEventListener("click", Player.undoLastAction);
         this.resetButton.addEventListener("click", () => {
             this.setScore(0);
         });
-        
+
         this.danger = 0;
 
         Player.players.push(this);
@@ -60,7 +60,7 @@ class Player {
     static undoLastAction() {
         const lastAction = Player.scoreHistory.pop();
         if (lastAction) {
-            const {player, score, dangers} = lastAction;
+            const { player, score, dangers } = lastAction;
             player.score = score;
             Player.players.forEach((currentPlayer, index) => {
                 currentPlayer.danger = dangers[index];
