@@ -247,7 +247,6 @@ class Sound {
     }
 
     play(volume = 0.5, pitch = this.pitch) {
-        console.log(pitch)
         const source = Sound.context.createBufferSource();
         source.buffer = this.buffer;
         const gainNode = Sound.context.createGain();
@@ -261,6 +260,10 @@ class Sound {
         if (Sound.sounds[soundName]) {
             Sound.sounds[soundName].play(volume);
         }
+    }
+
+    static async enable() {
+        await Sound.context.resume();
     }
 }
 

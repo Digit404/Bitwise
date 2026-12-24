@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Game Calculator</title>
+    <link rel="shortcut icon" href="/res/favicon.png" type="image/png">
+    <script src="/dark-mode.js"></script>
+    <link rel="stylesheet" href="/luminance.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="flex col screen-center">
+    <div class="card padded flex wide player" id="player-2">
+        <div class="total-value card anti flex wide text-center">0</div>
+        <div class="button-group">
+            <button class="button scoreButton">50</button>
+            <button class="button scoreButton">100</button>
+            <button class="button scoreButton">1K</button>
+        </div>
+        <div class="button-group">
+            <button class="button undo">UNDO</button>
+            <button class="button reset">RESET</button>
+        </div>
+    </div>
+
+    <div id="bigger" class="icon hide"></div>
+
+    <div class="card padded flex wide player" id="player-1">
+        <div class="total-value card anti flex wide text-center">0</div>
+        <div class="button-group">
+            <button class="button scoreButton">50</button>
+            <button class="button scoreButton">100</button>
+            <button class="button scoreButton">1K</button>
+        </div>
+        <div class="button-group">
+            <button class="button undo">UNDO</button>
+            <button class="button reset">RESET</button>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+
+</html>

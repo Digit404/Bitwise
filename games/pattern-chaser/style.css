@@ -292,43 +292,54 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    width: 560px;
-    height: 300px;
-    max-width: 90dvw;
-    border-radius: 2em;
-    box-shadow: -20px -20px 40px #fff,
-        20px 20px 40px #0003;
-    font-size: 2rem;
-    user-select: none;
-    transition: all 0.2s ease;
-
-    h1 {
-        transition: opacity 0.2s ease;
-    }
-
-    .perfect-star {
-        font-size: 0;
-        font-family: "Material Symbols Rounded";
-        font-variation-settings:
-            'FILL' 1,
-            'wght' 400,
-            'GRAD' 0,
-            'opsz' 24;
-        color: transparent;
-
-        .perfect & {
-            font-size: 8rem;
-            animation: star-in 1s ease forwards;
-        }
-    }
-
+    
     &.faded {
-        box-shadow: none;
-        display: flex;
         pointer-events: none;
+    }
+
+    .result-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 560px;
+        height: 300px;
+        max-width: 90dvw;
+        border-radius: 2em;
+        box-shadow: -20px -20px 40px #fff,
+            20px 20px 40px #0003;
+        font-size: 2rem;
+        user-select: none;
+        transition: all 0.2s ease;
 
         h1 {
-            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .perfect-star {
+            font-size: 0;
+            font-family: "Material Symbols Rounded";
+            font-variation-settings:
+                'FILL' 1,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            color: transparent;
+
+            .perfect & {
+                font-size: 8rem;
+                animation: star-in 1s ease forwards;
+            }
+        }
+
+        .faded & {
+            box-shadow: none;
+            display: flex;
+            pointer-events: none;
+
+            h1 {
+                opacity: 0;
+            }
         }
     }
 }

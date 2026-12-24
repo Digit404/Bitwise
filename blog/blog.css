@@ -309,7 +309,7 @@ a {
 }
 
 nav {
-    position: sticky;
+    position: fixed;
     top: 0;
     background: var(--text);
     color: var(--fg);
