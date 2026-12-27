@@ -1,0 +1,185 @@
+.icon {
+    user-select: none;
+}
+
+.dl-card {
+    width: 80dvw;
+    max-width: 800px;
+
+    .dl-header {
+        background-color: var(--text);
+        color: var(--bg);
+        position: relative;
+
+        .dl-heading {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 20px;
+            flex: 1 1 0;
+            min-width: 0;
+
+            .dl-icon {
+                font-size: 3rem;
+                user-select: none;
+
+                @media (max-width: 500px) {
+                    font-size: 2rem;
+                }
+
+                @media (max-width: 400px) {
+                    display: none;
+                }
+            }
+
+            .dl-title {
+                display: flex;
+                flex-direction: column;
+                flex: 1 1 0;
+                min-width: 0;
+
+                .dl-filename {
+                    min-width: 0;
+                    overflow: hidden;
+                    white-space: nowrap;
+                    text-overflow: ellipsis;
+                }
+            }
+
+            @media (max-width: 500px) {
+                padding-right: 3rem;
+            }
+        }
+
+        .dl-button {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 15px;
+
+            background-color: var(--fg);
+            color: var(--text);
+
+            padding: 1rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+            user-select: none;
+            width: 40%;
+            text-align: center;
+            justify-content: center;
+
+            .icon {
+                font-size: 2.5rem;
+            }
+
+            &.blue {
+                background-color: var(--blue);
+
+                @media (hover: hover) {
+                    &:hover {
+                        background-color: var(--blue-hover);
+                    }
+                }
+            }
+
+            @media (hover: hover) {
+                &:hover {
+                    background-color: var(--bg);
+                }
+            }
+
+            @media (max-width: 600px) {
+                p {
+                    display: none;
+                }
+            }
+
+            @media (max-width: 500px) {
+                background-color: transparent;
+                color: var(--bg);
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                width: 100%;
+                justify-content: flex-end;
+                padding: 2rem;
+
+                @media (hover: hover) {
+                    &:hover {
+                        background-color: transparent;
+                        color: var(--bg);
+                    }
+                }
+            }
+        }
+
+        *::selection {
+            background-color: var(--bg);
+            color: var(--text);
+        }
+    }
+
+    .dl-content {
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+
+        .dl-body {
+            flex: 1;
+        }
+
+        .dl-info {
+            width: 40%;
+
+            .dl-info-items {
+
+                >div {
+                    display: flex;
+                    position: relative;
+                    flex-flow: row wrap;
+                    gap: 0.25rem 1rem;
+                    align-items: baseline;
+                    padding: 0.5rem 0;
+
+                    &:not(:last-child)::after {
+                        content: "";
+                        position: absolute;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                        height: 3px;
+                        border-radius: 1337px;
+                        background-color: var(--fg);
+                    }
+
+                    p {
+                        color: var(--half);
+
+                        &:last-child {
+                            margin-left: auto;
+                            text-align: right;
+                            font-weight: bold;
+                            white-space: nowrap;
+                            overflow: hidden;
+                            text-overflow: ellipsis;
+                        }
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 600px) {
+            flex-direction: column;
+
+            .dl-info {
+                width: 100%;
+            }
+        }
+    }
+
+    @media (max-width: 600px) {
+        width: 90%;
+    }
+}
