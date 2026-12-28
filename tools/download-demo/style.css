@@ -123,7 +123,7 @@
 
     .dl-content {
         display: flex;
-        flex-direction: row;
+        flex-direction: row-reverse;
         gap: 15px;
 
         .dl-body {
